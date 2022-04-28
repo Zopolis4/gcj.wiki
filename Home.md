@@ -6,11 +6,10 @@ This is the de facto readme, given that I don't want to modify the gcc source tr
 
 Currently, this code will build on a default configuration of gcc. However, if you enable java, it will break on a number of errors (see below). Any and all help is welcome in tackling these errors.
 
-Formatting error:
 ```
-../../gcj/gcc/java/jcf-parse.cc: In function ‘void jcf_parse(JCF*)’:
-../../gcj/gcc/java/jcf-parse.cc:1429:66: error: unquoted whitespace character ‘\x0a’ in format [-Werror=format-diag]
- 1429 |     fatal_error (input_location, "error in constant pool entry %d\n", code);
+../../gcj/gcc/java/lang.cc:70:31: error: ‘handle_nonnull_attribute’ was not declared in this scope
+   70 |                               handle_nonnull_attribute, NULL },
+      |                               ^~~~~~~~~~~~~~~~~~~~~~~~
 ```
 
 ## Will this be integrated into gcc?
