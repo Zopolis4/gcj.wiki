@@ -80,7 +80,7 @@ make[1]: Leaving directory '/home/zopolis4/gcjbuild'
 make: *** [Makefile:1085: all] Error 2
 ```
 
-No idea how to fix this, all help welcome.
+If you want to help, the best thing you can do is to try and bisect the issue. Something must have changed between 37b204de605563e7932e26099d28ea8c86cb1935 and b43836914bdc2a37563cf31359b2c4803bfe4374, so the issue can eventually be bisected. In order to bisect, you'll need to bisect without checking out (`git bisect start --no-checkout`), and reapply all of my work on the msterrebase branch onto the commit you are rebasing on. 
 
 # Will this be integrated into gcc?
 
