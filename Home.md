@@ -7,7 +7,7 @@ The msterstable branch follows the Debian definition of stable (no regressions),
 
 # Contributing:
 
-The current configure flags being used to compile gcj are `--enable-languages=java --enable-maintainer-mode`. The current aim is to have gcj bootstrap and compile fully with all languages enabled (`--enable-languages=ada,c, c++,d,fortran,go,java,lto,objc,obj-c++`), and any and all help is welcome. After that, the plan is to replace GNU Classpath with the OpenJDK, making gcj a fully featured compiler, and then to go about modernizing it.
+The current configure flags being used to compile gcj are `--enable-languages=java --enable-maintainer-mode`. The current aim is to have gcj bootstrap and compile fully with all languages enabled (`--enable-languages=ada,c, c++,d,fortran,go,java,lto,objc,obj-c++`), and any and all help is welcome. After that, the plan is to replace GNU Classpath with the OpenJDK, making gcj a fully featured compiler, and then to go about further modernizing it.
 
 Currently, bootstrapping breaks on an [incorrect allocation of CNI classes](https://gcc.gnu.org/pipermail/gcc-help/2022-May/141597.html), leading to errors such as:
 
@@ -80,7 +80,7 @@ make[1]: Leaving directory '/home/zopolis4/gcjbuild'
 make: *** [Makefile:1085: all] Error 2
 ```
 
-If you want to help, the best thing you can do is to try and bisect the issue. Something must have changed between 37b204de605563e7932e26099d28ea8c86cb1935 and b43836914bdc2a37563cf31359b2c4803bfe4374, so the issue can eventually be bisected. In order to bisect, you'll need to bisect without checking out (`git bisect start --no-checkout`), and reapply all of my work on the msterrebase branch onto the commit you are rebasing on. 
+If you want to help, the best thing you can do is to try and bisect the issue. Something must have changed between 37b204de605563e7932e26099d28ea8c86cb1935 and b43836914bdc2a37563cf31359b2c4803bfe4374, so the issue can eventually be bisected. In order to bisect, you'll need to bisect without checking out (`git bisect start --no-checkout`), and reapply all of my work on the mstermerge branch onto the commit you are rebasing on. 
 
 # Will this be integrated into gcc?
 
